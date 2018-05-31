@@ -4,7 +4,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use rndediiv2\SmartDevTable\Facade\SmartDevTable;
+use rndediiv2\SmartDevTable\Facades\SmartDevTable;
 
 class ContactController extends Controller
 {
